@@ -6,6 +6,8 @@
 
 > Everything shown is made up, and the app is not connected to other systems. Its confidential reporting path must be reviewed by a child-protection expert before real use.
 
+**[Live demo](https://asrama-roudhotul-jannah.vercel.app)**
+
 ## Features
 
 - Night roll call, duty roster, confiscated items and incident notes
